@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Valquíria Meira | Harmonização Facial — Itaim Bibi, SP</title>
+    <meta name="description" content="Biomédica Especialista em Harmonização Facial no Itaim Bibi, SP (CRBM 36253). Protocolo Beauty Face®, Escultura Labial, Rinomodelação, Harmonização Sutil e Qualidade de Pele.">
+    
+    <!-- Tipografia Oficial: Cormorant Garamond + Montserrat (sem cursivas) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Ícones Gratuitos (FontAwesome 6.5.1) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- ==========================================================
+         META PIXEL CODE (Substitua SEU_PIXEL_ID pelo ID da BM dela)
+         ========================================================== -->
+    <!--
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'SEU_PIXEL_ID');
+      fbq('track', 'PageView');
+    </script>
+    -->
+
+    <style>
+        :root {
+            /* Direção Criativa Oficial: Quiet Luxury + Modern Clinical Elegance */
+            --ivory: #FAF8F5;
+            --nude: #F2ECE4;
+            --areia: #E5DACE;
+            --card-white: #FFFFFF;
+            --champagne: #C8A97E;
+            --taupe: #7A6E65;
+            --taupe-hover: #635850;
+            --marrom: #3B261C;
+            --marrom-hover: #271811;
+            --text-dark: #2C211C;
+            --text-muted: #6C6058;
+            --border-soft: rgba(200, 169, 126, 0.38);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--ivory);
+            background-image: radial-gradient(circle at top center, var(--nude) 0%, var(--ivory) 70%);
+            color: var(--text-dark);
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 36px 20px 28px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 440px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Foto de Perfil + Selo Monograma VM */
+        .profile-wrapper {
+            position: relative;
+            width: 122px;
+            height: 122px;
+            border-radius: 50%;
+            padding: 4px;
+            background: linear-gradient(135deg, var(--champagne), var(--marrom));
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(59, 38, 28, 0.12);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 15%;
+            border: 3px solid var(--ivory);
+            background-color: var(--areia);
+        }
+
+        .monogram-badge {
+            position: absolute;
+            bottom: -2px;
+            right: -2px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: var(--card-white);
+            border: 1.5px solid var(--champagne);
+            color: var(--marrom);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(59, 38, 28, 0.14);
+        }
+
+        /* Cabeçalho */
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.15rem;
+            font-weight: 600;
+            color: var(--marrom);
+            letter-spacing: 0.4px;
+            line-height: 1.15;
+            margin-bottom: 4px;
+        }
+
+        .subtitle {
+            font-size: 0.76rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--champagne);
+            margin-bottom: 14px;
+        }
+
+        .bio {
+            font-size: 0.88rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            line-height: 1.55;
+            max-width: 350px;
+            margin-bottom: 12px;
+        }
+
+        .location-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.78rem;
+            color: var(--taupe);
+            background: rgba(200, 169, 126, 0.16);
+            padding: 6px 15px;
+            border-radius: 20px;
+            margin-bottom: 28px;
+        }
+
+        .location-badge i {
+            color: var(--champagne);
+        }
+
+        /* Lista de Botões */
+        .links-list {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 32px;
+        }
+
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 16px 22px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 500;
+            transition: all 0.28s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-link .btn-content {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-align: left;
+        }
+
+        .btn-link i.icon-left {
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .btn-link i.icon-right {
+            font-size: 0.85rem;
+            opacity: 0.65;
+            transition: transform 0.25s ease;
+            flex-shrink: 0;
+        }
+
+        .btn-link:hover i.icon-right {
+            transform: translateX(4px);
+        }
+
+        .btn-subtext {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 300;
+            opacity: 0.88;
+            margin-top: 3px;
+            line-height: 1.35;
+        }
+
+        /* Botão Principal (WhatsApp - Marrom) */
+        .btn-primary {
+            background-color: var(--marrom);
+            color: #FFFFFF;
+            box-shadow: 0 8px 20px rgba(59, 38, 28, 0.18);
+        }
+
+        .btn-primary i.icon-left {
+            color: var(--champagne);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--marrom-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(59, 38, 28, 0.24);
+        }
+
+        /* Botões Secundários (Branco + Borda Champagne) */
+        .btn-secondary {
+            background-color: var(--card-white);
+            color: var(--marrom);
+            border: 1px solid var(--border-soft);
+            box-shadow: 0 4px 12px rgba(59, 38, 28, 0.04);
+        }
+
+        .btn-secondary i.icon-left {
+            color: var(--champagne);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--marrom);
+            background-color: #FCFBF9;
+            transform: translateY(-2px);
+        }
+
+        /* Botão Destaque Protocolo Beauty Face (Taupe + Detalhe Champagne — substitui o verde) */
+        .btn-beautyface {
+            background: linear-gradient(135deg, var(--taupe) 0%, #5F544C 100%);
+            color: #FFFFFF;
+            border: 1px solid rgba(200, 169, 126, 0.45);
+            box-shadow: 0 6px 18px rgba(122, 110, 101, 0.22);
+        }
+
+        .btn-beautyface i.icon-left {
+            color: var(--champagne);
+        }
+
+        .btn-beautyface:hover {
+            background: linear-gradient(135deg, var(--taupe-hover) 0%, var(--marrom) 100%);
+            transform: translateY(-2px);
+        }
+
+        /* Redes Sociais */
+        .social-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .social-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: var(--card-white);
+            border: 1px solid var(--border-soft);
+            color: var(--marrom);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: all 0.25s ease;
+        }
+
+        .social-icon:hover {
+            background-color: var(--marrom);
+            color: #FFFFFF;
+            border-color: var(--marrom);
+            transform: translateY(-2px);
+        }
+
+        /* Rodapé Ético (Compliance CFBM) */
+        footer {
+            border-top: 1px solid rgba(200, 169, 126, 0.3);
+            padding-top: 18px;
+            width: 100%;
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        footer .crbm {
+            font-weight: 600;
+            color: var(--taupe);
+            margin-bottom: 4px;
+        }
+
+        footer .agency-credit {
+            margin-top: 14px;
+            font-size: 0.65rem;
+            opacity: 0.72;
+        }
+
+        footer .agency-credit a {
+            color: var(--taupe);
+            text-decoration: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <!-- Foto de Perfil: substitua depois pela nova foto com batom mais claro que ela enviar -->
+        <div class="profile-wrapper">
+            <img src="dra-val.jpeg" alt="Dra. Valquíria Meira" class="profile-img">
+            <span class="monogram-badge" aria-hidden="true">VM</span>
+        </div>
+
+        <h1>Dra. Valquíria Meira</h1>
+        <p class="subtitle">Harmonização Facial</p>
+
+        <p class="bio">
+            Harmonia em cada detalhe, pele saudável e estratégia sem excessos — resultados elegantes respeitando a sua identidade.
+        </p>
+
+        <div class="location-badge">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Itaim Bibi, São Paulo</span>
+        </div>
+
+        <!-- Botões de Ação -->
+        <div class="links-list">
+            
+            <!-- 1. WhatsApp Principal (destacando que tudo começa na consulta) -->
+            <a href="https://wa.me/5511993923335?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20da%20Dra.%20Valqu%C3%ADria%20Meira%20e%20gostaria%20de%20agendar%20minha%20consulta%20de%20avalia%C3%A7%C3%A3o." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-link btn-primary"
+               onclick="if(typeof fbq !== 'undefined'){ fbq('track', 'Contact'); }">
+                <div class="btn-content">
+                    <i class="fa-brands fa-whatsapp icon-left"></i>
+                    <div>
+                        Agendar Consulta de Avaliação
+                        <span class="btn-subtext">Tudo começa na consulta • Atendimento exclusivo pelo WhatsApp</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right icon-right"></i>
+            </a>
+
+            <!-- 2. Conhecer os Procedimentos (incluindo Qualidade de Pele e mantendo Lábios unificado) -->
+            <a href="https://dravalquiriameira.com.br" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-link btn-secondary">
+                <div class="btn-content">
+                    <i class="fa-regular fa-gem icon-left"></i>
+                    <div>
+                        Conhecer os Procedimentos
+                        <span class="btn-subtext">Escultura Labial, Rinomodelação, Harmonização e Qualidade de Pele</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right icon-right"></i>
+            </a>
+
+            <!-- 3. Localização Google Maps -->
+            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Joaquim+Floriano+413+Itaim+Bibi+Sao+Paulo+SP" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-link btn-secondary">
+                <div class="btn-content">
+                    <i class="fa-solid fa-map-location-dot icon-left"></i>
+                    <div>
+                        Como Chegar ao Consultório
+                        <span class="btn-subtext">R. Joaquim Floriano, 413 - 9º andar, Itaim Bibi</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right icon-right"></i>
+            </a>
+
+            <!-- 4. Protocolo Beauty Face® (substituindo o Lumina e trocando o verde por Taupe + Champagne) -->
+            <a href="https://wa.me/5511993923335?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Protocolo%20Beauty%20Face%20da%20Dra.%20Valqu%C3%ADria%20Meira." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-link btn-beautyface"
+               onclick="if(typeof fbq !== 'undefined'){ fbq('track', 'Contact'); }">
+                <div class="btn-content">
+                    <i class="fa-solid fa-wand-magic-sparkles icon-left"></i>
+                    <div>
+                        Protocolo Beauty Face&reg;
+                        <span class="btn-subtext">Protocolo exclusivo • Saiba mais</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-right icon-right"></i>
+            </a>
+
+        </div>
+
+        <!-- Ícones Sociais -->
+        <div class="social-row">
+            <a href="https://www.instagram.com/dravalquiriameira/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/5511993923335" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+
+        <!-- Rodapé Legal (Compliance CFBM) -->
+        <footer>
+            <p class="crbm">Dra. Valquíria Campos Meira • Biomédica Esteta • CRBM 36253</p>
+            <p>Publicidade em conformidade com o Código de Ética Biomédico (Resoluções CFBM nº 330/2020 e nº 240/2014).</p>
+            <p class="agency-credit">Desenvolvido por <a href="#">Eleven FaMa</a></p>
+        </footer>
+    </main>
+
+</body>
+</html>
